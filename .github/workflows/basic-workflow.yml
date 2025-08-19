@@ -1,0 +1,18 @@
+name: Basic Workflow
+
+# Trigger workflow on push to main branch
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Print Hello Message
+        run: echo "Hello GitHub Actions!"
